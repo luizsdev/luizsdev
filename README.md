@@ -1,9 +1,7 @@
-# Hi there 👋 I'm Luiz Guilherme Sanches
-- 🌍  I am based in Rio de Janeiro, Brazil
-- ✉️  You can contact me at luizsdev@gmail.com
-<div align="center">
-  <br>
-  <a href="https://www.linkedin.com/in/luizsdev/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-</div>
+# Hi, I’m Luiz Guilherme Sanches.
+
+I’m a software engineer based in Rio de Janeiro, Brazil. I like figuring out how the tools I use every day work and tinkering with them until they feel right.
+
+Lately, I’ve been writing Swift and Blood and experimenting with voice controls and trackpad gestures on macOS.
+
+[luizsdev@gmail.com](mailto:luizsdev@gmail.com) · [LinkedIn](https://www.linkedin.com/in/luizsdev/)
